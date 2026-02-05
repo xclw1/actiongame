@@ -1,0 +1,44 @@
+{
+  "id": "underworld_gate",
+  "name": "Underworld Gate",
+  "traversals": [11, 10, 12],
+  "arenas": [
+    {
+      "id": "river_of_echoes",
+      "bounds": {"x": 11, "y": 0, "width": 20, "height": 8},
+      "waves": [
+        {"enemies": [{"type": "wraith", "count": 2, "spawnPoints": [{"x": 14, "y": 3}, {"x": 27, "y": 3}], "delayBetweenSpawns": 0.9}, {"type": "grunt_skeleton", "count": 4, "spawnPoints": [{"x": 20, "y": 2}], "delayBetweenSpawns": 0.35}]},
+        {"enemies": [{"type": "wraith", "count": 3, "spawnPoints": [{"x": 14, "y": 3}, {"x": 27, "y": 3}], "delayBetweenSpawns": 0.75}, {"type": "shielded_hoplite", "count": 2, "spawnPoints": [{"x": 20, "y": 2}], "delayBetweenSpawns": 0.55}]},
+        {"enemies": [{"type": "elite_harpy", "count": 2, "spawnPoints": [{"x": 20, "y": 5}], "delayBetweenSpawns": 0.65}, {"type": "wraith", "count": 2, "spawnPoints": [{"x": 16, "y": 3}, {"x": 24, "y": 3}], "delayBetweenSpawns": 0.6}]}
+      ]
+    },
+    {
+      "id": "chains_of_judgment",
+      "bounds": {"x": 42, "y": 0, "width": 20, "height": 8},
+      "waves": [
+        {"enemies": [{"type": "berserker_minotaur_lite", "count": 2, "spawnPoints": [{"x": 45, "y": 2}, {"x": 58, "y": 2}], "delayBetweenSpawns": 0.65}, {"type": "wraith", "count": 1, "spawnPoints": [{"x": 52, "y": 3}], "delayBetweenSpawns": 0.9}]},
+        {"enemies": [{"type": "elite_harpy", "count": 2, "spawnPoints": [{"x": 52, "y": 5}], "delayBetweenSpawns": 0.6}, {"type": "serpent_caster", "count": 2, "spawnPoints": [{"x": 44, "y": 2}, {"x": 59, "y": 2}], "delayBetweenSpawns": 0.75}]},
+        {"enemies": [{"type": "wraith", "count": 3, "spawnPoints": [{"x": 46, "y": 3}, {"x": 58, "y": 3}], "delayBetweenSpawns": 0.65}, {"type": "berserker_minotaur_lite", "count": 2, "spawnPoints": [{"x": 52, "y": 2}], "delayBetweenSpawns": 0.6}]}
+      ]
+    },
+    {
+      "id": "obsidian_seal",
+      "bounds": {"x": 73, "y": 0, "width": 22, "height": 8},
+      "waves": [
+        {"enemies": [{"type": "elite_harpy", "count": 2, "spawnPoints": [{"x": 81, "y": 5}], "delayBetweenSpawns": 0.55}, {"type": "wraith", "count": 2, "spawnPoints": [{"x": 76, "y": 3}, {"x": 89, "y": 3}], "delayBetweenSpawns": 0.7}]},
+        {"enemies": [{"type": "heavy_golem", "count": 2, "spawnPoints": [{"x": 77, "y": 2}, {"x": 88, "y": 2}], "delayBetweenSpawns": 0.8}, {"type": "elite_harpy", "count": 2, "spawnPoints": [{"x": 82, "y": 5}], "delayBetweenSpawns": 0.55}]},
+        {"enemies": [{"type": "wraith", "count": 3, "spawnPoints": [{"x": 78, "y": 3}, {"x": 88, "y": 3}], "delayBetweenSpawns": 0.6}, {"type": "berserker_minotaur_lite", "count": 2, "spawnPoints": [{"x": 82, "y": 2}], "delayBetweenSpawns": 0.65}, {"type": "elite_harpy", "count": 2, "spawnPoints": [{"x": 82, "y": 5}], "delayBetweenSpawns": 0.6}]}
+      ]
+    }
+  ],
+  "preBossCorridorSeconds": 22,
+  "boss": {
+    "id": "Infernal Judge",
+    "phases": [
+      {"phase": 1, "hpMultiplier": 1.0, "telegraphedAttacks": ["Gavel lunge", "Soul bolt"]},
+      {"phase": 2, "hpMultiplier": 1.3, "telegraphedAttacks": ["Summon adjudicators", "Burning sigil lines"]},
+      {"phase": 3, "hpMultiplier": 1.7, "telegraphedAttacks": ["Judgment rain", "Ring collapse hazard"]}
+    ]
+  },
+  "enemyTypesIntroduced": ["wraith", "elite_harpy"]
+}
