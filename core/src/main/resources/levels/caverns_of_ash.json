@@ -1,0 +1,44 @@
+{
+  "id": "caverns_of_ash",
+  "name": "Caverns of Ash",
+  "traversals": [10, 11, 9],
+  "arenas": [
+    {
+      "id": "steam_choke",
+      "bounds": {"x": 10, "y": 0, "width": 20, "height": 8},
+      "waves": [
+        {"enemies": [{"type": "serpent_caster", "count": 2, "spawnPoints": [{"x": 13, "y": 2}, {"x": 25, "y": 2}], "delayBetweenSpawns": 0.8}, {"type": "grunt_skeleton", "count": 3, "spawnPoints": [{"x": 18, "y": 2}], "delayBetweenSpawns": 0.35}]},
+        {"enemies": [{"type": "heavy_golem", "count": 1, "spawnPoints": [{"x": 20, "y": 2}], "delayBetweenSpawns": 0.6}, {"type": "serpent_caster", "count": 3, "spawnPoints": [{"x": 12, "y": 2}, {"x": 26, "y": 2}], "delayBetweenSpawns": 0.75}]},
+        {"enemies": [{"type": "heavy_golem", "count": 2, "spawnPoints": [{"x": 15, "y": 2}, {"x": 24, "y": 2}], "delayBetweenSpawns": 0.8}, {"type": "fast_satyr", "count": 2, "spawnPoints": [{"x": 20, "y": 2}], "delayBetweenSpawns": 0.5}]}
+      ]
+    },
+    {
+      "id": "ember_lift",
+      "bounds": {"x": 40, "y": 0, "width": 20, "height": 8},
+      "waves": [
+        {"enemies": [{"type": "serpent_caster", "count": 2, "spawnPoints": [{"x": 43, "y": 2}, {"x": 56, "y": 2}], "delayBetweenSpawns": 0.7}, {"type": "harpy_flyer", "count": 1, "spawnPoints": [{"x": 50, "y": 5}], "delayBetweenSpawns": 0.8}]},
+        {"enemies": [{"type": "heavy_golem", "count": 2, "spawnPoints": [{"x": 45, "y": 2}, {"x": 55, "y": 2}], "delayBetweenSpawns": 0.8}, {"type": "harpy_flyer", "count": 2, "spawnPoints": [{"x": 50, "y": 5}], "delayBetweenSpawns": 0.6}]},
+        {"enemies": [{"type": "berserker_minotaur_lite", "count": 1, "spawnPoints": [{"x": 50, "y": 2}], "delayBetweenSpawns": 0.5}, {"type": "serpent_caster", "count": 3, "spawnPoints": [{"x": 44, "y": 2}, {"x": 56, "y": 2}], "delayBetweenSpawns": 0.6}]}
+      ]
+    },
+    {
+      "id": "molten_throne",
+      "bounds": {"x": 70, "y": 0, "width": 22, "height": 8},
+      "waves": [
+        {"enemies": [{"type": "heavy_golem", "count": 2, "spawnPoints": [{"x": 73, "y": 2}, {"x": 88, "y": 2}], "delayBetweenSpawns": 0.85}]},
+        {"enemies": [{"type": "berserker_minotaur_lite", "count": 2, "spawnPoints": [{"x": 76, "y": 2}, {"x": 86, "y": 2}], "delayBetweenSpawns": 0.7}, {"type": "serpent_caster", "count": 2, "spawnPoints": [{"x": 81, "y": 2}], "delayBetweenSpawns": 0.65}]},
+        {"enemies": [{"type": "heavy_golem", "count": 2, "spawnPoints": [{"x": 74, "y": 2}, {"x": 87, "y": 2}], "delayBetweenSpawns": 0.8}, {"type": "berserker_minotaur_lite", "count": 2, "spawnPoints": [{"x": 80, "y": 2}], "delayBetweenSpawns": 0.6}]}
+      ]
+    }
+  ],
+  "preBossCorridorSeconds": 18,
+  "boss": {
+    "id": "Titan of Cinders",
+    "phases": [
+      {"phase": 1, "hpMultiplier": 1.0, "telegraphedAttacks": ["Forearm smash", "Lava toss"]},
+      {"phase": 2, "hpMultiplier": 1.35, "telegraphedAttacks": ["Twin shockwave slams", "Steam vent eruption"]},
+      {"phase": 3, "hpMultiplier": 1.6, "telegraphedAttacks": ["Meteor hammer chain", "Arena crack wave"]}
+    ]
+  },
+  "enemyTypesIntroduced": ["serpent_caster", "heavy_golem", "berserker_minotaur_lite"]
+}
